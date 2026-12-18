@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "25182688671",
+    "project_id": "pmsv2-ba64c",
+    "storage_bucket": "pmsv2-ba64c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:25182688671:android:85c36c0d50b75b81c619aa",
+        "android_client_info": {
+          "package_name": "com.achyuta.siddharthparent"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv9jIRBjxpWw2Ej77G93D0Ixw_YD50ocE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

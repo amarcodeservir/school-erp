@@ -1,0 +1,22 @@
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.iml
+
+# JVM crash / heap dumps & logs
+*.hprof
+*.log
+hs_err_pid*.log
+build_log.txt
+
+# Build & cache artifacts
+**/build/
+**/.dart_tool/
+**/.kotlin/
+**/.gradle/
+
+# Keystores & secrets
+*.jks
+*.keystore
+key.properties

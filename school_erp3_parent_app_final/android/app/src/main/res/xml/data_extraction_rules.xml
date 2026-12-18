@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 12+ (cloud backup + device-to-device transfer). Exclude
+  flutter_secure_storage's encrypted SharedPreferences so it is never restored
+  onto another install/device without its Android Keystore key (which would
+  cause BadPaddingException: BAD_DECRYPT on first read).
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="FlutterSecureStorage.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="FlutterSecureStorage.xml" />
+    </device-transfer>
+</data-extraction-rules>

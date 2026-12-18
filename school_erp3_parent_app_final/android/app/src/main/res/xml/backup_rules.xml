@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android <= 11 (Auto Backup). Exclude flutter_secure_storage's encrypted
+  SharedPreferences from backup. Its AES master key lives in the Android
+  Keystore and is NOT backed up, so restoring this file onto a new install
+  produces BadPaddingException: BAD_DECRYPT. Auth tokens must not be backed up
+  anyway.
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="FlutterSecureStorage.xml" />
+</full-backup-content>
